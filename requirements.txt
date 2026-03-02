@@ -1,0 +1,9 @@
+fastapi==0.110.0
+uvicorn==0.29.0
+streamlit==1.32.2
+tensorflow
+Pillow==10.2.0
+python-multipart==0.0.9
+jupyter
+matplotlib
+tqdm
